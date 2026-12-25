@@ -13,7 +13,7 @@ from matplotlib.font_manager import FontProperties
 from matplotlib.textpath import TextPath
 
 NAME = "Abdul Rehman"
-LINES = ["AI/ML engineer", "LLM apps, RAG and agents"]
+LINES = ["AI/ML engineer", "LLM and full-stack apps"]
 # (how far along the route, label, x offset, y offset, text anchor)
 MILESTONES = [(0, "Software engineering degree, 2024", 15, 6, "start"),
               (.27, "AI/ML intern, Arch Technology", 9, -14, "start"),
