@@ -29,7 +29,7 @@ Built with TypeScript, React, Hono and PostgreSQL.
 
 | Project | Result | Built with |
 |---|---|---|
-| [Fashion-MNIST classifier](https://github.com/Abdul-Rehman-5/Fashion-MNSIT) | 92.2% accuracy on 10,000 test images | PyTorch |
+| [Fashion-MNIST classifier](https://github.com/Abdul-Rehman-5/Fashion-MNIST) | 92.2% accuracy on 10,000 test images | PyTorch |
 | [Diabetes risk prediction](https://github.com/Abdul-Rehman-5/Diabetes-Prediction-ML) | Finds 83% of positive cases, 0.813 ROC-AUC | scikit-learn, Streamlit |
 
 ## Experience
